@@ -377,3 +377,43 @@ Data Cleaning
 
 ## Skills
 Excel | Data Cleaning | TRIM | CLEAN
+
+# 90 Days of Data Analytics
+
+A structured learning journey to develop practical Data Analytics skills through daily learning, hands-on exercises, and projects.
+
+## Learning Roadmap
+
+| Phase | Days | Focus |
+|---|---|---|
+| Phase 1 | 1–15 | Python Fundamentals |
+| Phase 2 | 16–30 | SQL and Database Concepts |
+| Phase 3 | 31–45 | Excel and Data Cleaning |
+| Phase 4 | 46–60 | Power BI and Data Visualization |
+| Phase 5 | 61–75 | Statistics and Exploratory Data Analysis |
+| Phase 6 | 76–90 | Projects and Portfolio Development |
+
+## Tools and Technologies
+- Python
+- SQL
+- Excel
+- Power BI
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+## Learning Resources
+- Official Python Documentation
+- W3Schools
+- SQLBolt
+- Microsoft Learn
+- Kaggle
+
+## Daily Progress
+
+Daily progress, practice exercises, code examples, and key learnings will be documented here.
+
+## Goal
+
+Build a strong foundation in Data Analytics and develop practical projects that demonstrate analytical and problem-solving skills.
